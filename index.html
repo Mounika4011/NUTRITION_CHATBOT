@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>AI Nutrition Chatbot</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:linear-gradient(to right,#4facfe,#00f2fe);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+background:white;
+width:450px;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.chatbox{
+height:250px;
+overflow-y:auto;
+border:1px solid #ddd;
+padding:10px;
+margin-bottom:10px;
+}
+
+.user{
+text-align:right;
+color:black;
+margin:5px;
+}
+
+.bot{
+text-align:left;
+color:#007bff;
+margin:5px;
+}
+
+input{
+width:80%;
+padding:8px;
+}
+
+button{
+padding:8px;
+background:#4facfe;
+color:white;
+border:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>🥗 AI Nutrition Chatbot</h2>
+
+<div class="chatbox">
+
+{% if user %}
+<p class="user"><b>You:</b> {{user}}</p>
+{% endif %}
+
+{% if bot %}
+<pre class="bot">{{bot}}</pre>
+{% endif %}
+
+</div>
+
+<form method="POST">
+
+<input type="text" name="message" placeholder="Enter disease or symptom">
+
+<button type="submit">Send</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,253 @@
+{
+"iron deficiency":{
+"symptoms":"Fatigue, pale skin, dizziness, shortness of breath",
+"precautions":"Eat iron rich foods, avoid tea or coffee after meals",
+"food":"Spinach, lentils, red meat, beetroot, dates"
+},
+
+"vitamin a deficiency":{
+"symptoms":"Night blindness, dry skin, poor vision",
+"precautions":"Eat vitamin A rich foods",
+"food":"Carrots, pumpkin, spinach, mango"
+},
+
+"vitamin b1 deficiency":{
+"symptoms":"Weakness, nerve problems, loss of appetite",
+"precautions":"Eat whole grains and legumes",
+"food":"Brown rice, sunflower seeds, beans"
+},
+
+"vitamin b2 deficiency":{
+"symptoms":"Cracked lips, sore throat, skin disorders",
+"precautions":"Maintain balanced diet",
+"food":"Milk, eggs, green vegetables"
+},
+
+"vitamin b3 deficiency":{
+"symptoms":"Diarrhea, dermatitis, dementia",
+"precautions":"Consume balanced diet rich in protein",
+"food":"Chicken, tuna, peanuts"
+},
+
+"vitamin b5 deficiency":{
+"symptoms":"Fatigue, headache, numbness",
+"precautions":"Maintain healthy diet",
+"food":"Avocado, mushrooms, eggs"
+},
+
+"vitamin b6 deficiency":{
+"symptoms":"Skin rash, depression, confusion",
+"precautions":"Eat vitamin B6 rich foods",
+"food":"Bananas, chicken, potatoes"
+},
+
+"vitamin b7 deficiency":{
+"symptoms":"Hair thinning, skin rash",
+"precautions":"Eat biotin rich foods",
+"food":"Egg yolk, nuts, seeds"
+},
+
+"vitamin b9 deficiency":{
+"symptoms":"Fatigue, mouth sores, anemia",
+"precautions":"Increase folate intake",
+"food":"Spinach, lentils, oranges"
+},
+
+"vitamin b12 deficiency":{
+"symptoms":"Memory problems, numbness, fatigue",
+"precautions":"Eat animal based foods",
+"food":"Fish, eggs, dairy products"
+},
+
+"vitamin c deficiency":{
+"symptoms":"Bleeding gums, weak immunity, slow wound healing",
+"precautions":"Eat fresh fruits daily",
+"food":"Oranges, lemon, guava, broccoli"
+},
+
+"vitamin d deficiency":{
+"symptoms":"Bone pain, muscle weakness",
+"precautions":"Get sunlight exposure",
+"food":"Milk, egg yolk, salmon"
+},
+
+"vitamin e deficiency":{
+"symptoms":"Muscle weakness, vision problems",
+"precautions":"Eat healthy fats",
+"food":"Almonds, sunflower seeds, spinach"
+},
+
+"vitamin k deficiency":{
+"symptoms":"Excess bleeding, easy bruising",
+"precautions":"Include leafy greens",
+"food":"Kale, spinach, broccoli"
+},
+
+"protein deficiency":{
+"symptoms":"Muscle loss, weakness, swelling",
+"precautions":"Increase protein intake",
+"food":"Eggs, chicken, fish, beans"
+},
+
+"calcium deficiency":{
+"symptoms":"Weak bones, muscle cramps",
+"precautions":"Increase calcium intake",
+"food":"Milk, yogurt, cheese"
+},
+
+"magnesium deficiency":{
+"symptoms":"Muscle cramps, fatigue",
+"precautions":"Eat magnesium rich foods",
+"food":"Nuts, seeds, spinach"
+},
+
+"zinc deficiency":{
+"symptoms":"Hair loss, weak immunity",
+"precautions":"Eat zinc rich foods",
+"food":"Pumpkin seeds, nuts, whole grains"
+},
+
+"iodine deficiency":{
+"symptoms":"Goiter, weight gain, fatigue",
+"precautions":"Use iodized salt",
+"food":"Seafood, dairy products"
+},
+
+"selenium deficiency":{
+"symptoms":"Weak immunity, muscle weakness",
+"precautions":"Include selenium rich foods",
+"food":"Brazil nuts, tuna, eggs"
+},
+
+"potassium deficiency":{
+"symptoms":"Muscle weakness, irregular heartbeat",
+"precautions":"Eat potassium rich foods",
+"food":"Bananas, potatoes, oranges"
+},
+
+"sodium deficiency":{
+"symptoms":"Headache, nausea, confusion",
+"precautions":"Maintain electrolyte balance",
+"food":"Salted foods, soups"
+},
+
+"phosphorus deficiency":{
+"symptoms":"Bone pain, weakness",
+"precautions":"Eat phosphorus rich foods",
+"food":"Dairy products, fish"
+},
+
+"copper deficiency":{
+"symptoms":"Fatigue, weak bones",
+"precautions":"Include copper foods",
+"food":"Shellfish, nuts, seeds"
+},
+
+"fluoride deficiency":{
+"symptoms":"Tooth decay",
+"precautions":"Drink fluoridated water",
+"food":"Seafood, tea"
+},
+
+"chromium deficiency":{
+"symptoms":"High blood sugar, fatigue",
+"precautions":"Balanced diet",
+"food":"Broccoli, whole grains"
+},
+
+"manganese deficiency":{
+"symptoms":"Bone weakness, fatigue",
+"precautions":"Eat manganese foods",
+"food":"Nuts, legumes"
+},
+
+"omega 3 deficiency":{
+"symptoms":"Dry skin, poor memory",
+"precautions":"Eat healthy fats",
+"food":"Salmon, flaxseeds"
+},
+
+"fiber deficiency":{
+"symptoms":"Constipation, digestive problems",
+"precautions":"Eat fiber rich foods",
+"food":"Oats, fruits, vegetables"
+},
+
+"water deficiency":{
+"symptoms":"Dehydration, dizziness",
+"precautions":"Drink adequate water",
+"food":"Watermelon, cucumber"
+},
+
+"malnutrition":{
+"symptoms":"Weight loss, weakness",
+"precautions":"Balanced diet",
+"food":"Whole grains, fruits"
+},
+
+"undernutrition":{
+"symptoms":"Weight loss, fatigue",
+"precautions":"Increase calorie intake",
+"food":"Rice, nuts, milk"
+},
+
+"kwashiorkor":{
+"symptoms":"Swollen belly, muscle wasting",
+"precautions":"Adequate protein intake",
+"food":"Milk, eggs, beans"
+},
+
+"marasmus":{
+"symptoms":"Severe weight loss",
+"precautions":"Balanced nutrition",
+"food":"Protein rich foods"
+},
+
+"anemia":{
+"symptoms":"Fatigue, pale skin",
+"precautions":"Increase iron intake",
+"food":"Spinach, red meat"
+},
+
+"goiter":{
+"symptoms":"Neck swelling",
+"precautions":"Use iodized salt",
+"food":"Seafood, dairy"
+},
+
+"rickets":{
+"symptoms":"Bone deformities",
+"precautions":"Sun exposure",
+"food":"Milk, fish"
+},
+
+"osteoporosis":{
+"symptoms":"Weak bones",
+"precautions":"Calcium intake",
+"food":"Milk, yogurt"
+},
+
+"scurvy":{
+"symptoms":"Bleeding gums",
+"precautions":"Eat citrus fruits",
+"food":"Oranges, lemon"
+},
+
+"pellagra":{
+"symptoms":"Dermatitis, diarrhea",
+"precautions":"Niacin intake",
+"food":"Peanuts, chicken"
+},
+
+"beriberi":{
+"symptoms":"Weak muscles",
+"precautions":"Eat whole grains",
+"food":"Brown rice"
+},
+
+"night blindness":{
+"symptoms":"Poor vision at night",
+"precautions":"Vitamin A foods",
+"food":"Carrots"
+}
+}
